@@ -6,7 +6,7 @@
   "dependencies": {
     "@actions/core": "2.0.3",
     "@mermaid-js/mermaid-cli": "12.2.0",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "css-tree": "3.2.1",
     "jsdom": "31.2.0",
     "jsonpath-plus": "11.3.0",
