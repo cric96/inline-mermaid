@@ -1,6 +1,6 @@
 import {promises} from 'fs';
 import {JSDOM} from 'jsdom';
-import core from '@actions/core';
+import * as core from '@actions/core';
 import find from 'recursive-path-finder-regexp';
 import {inlineSvgInPage, loadMermaidConfig} from './lib.js';
 
