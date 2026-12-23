@@ -1,3 +1,43 @@
+## [1.25.1](https://github.com/cric96/inline-mermaid/compare/1.25.0...1.25.1) (2026-12-23)
+
+### Dependency updates
+
+* **deps:** update dependency @vercel/ncc to v0.45.1 ([#578](https://github.com/cric96/inline-mermaid/issues/578)) ([aa47fad](https://github.com/cric96/inline-mermaid/commit/aa47fad1405cd2a0b1090e08db22f30ddfd992e6))
+* **deps:** update dependency eslint to v10.15.0 ([#561](https://github.com/cric96/inline-mermaid/issues/561)) ([70d8ac8](https://github.com/cric96/inline-mermaid/commit/70d8ac8966d708480e4937975e5a978248475c74))
+* **deps:** update dependency eslint to v10.16.0 ([#566](https://github.com/cric96/inline-mermaid/issues/566)) ([b5a731f](https://github.com/cric96/inline-mermaid/commit/b5a731f9e32d6920b27db4b61025288edef7e926))
+* **deps:** update dependency eslint to v10.17.0 ([#577](https://github.com/cric96/inline-mermaid/issues/577)) ([eacd12b](https://github.com/cric96/inline-mermaid/commit/eacd12be00192159f703da4e0559011e62a0abc0))
+* **deps:** update dependency globals to v17.15.0 ([#569](https://github.com/cric96/inline-mermaid/issues/569)) ([87f3d02](https://github.com/cric96/inline-mermaid/commit/87f3d02ef20cfc65657da6281fd714c2009508bc))
+* **deps:** update dependency jsdom to v31 ([#558](https://github.com/cric96/inline-mermaid/issues/558)) ([3f1e045](https://github.com/cric96/inline-mermaid/commit/3f1e0459e12acc711f0a751ac4a776d1438fcbf2))
+* **deps:** update dependency jsdom to v31.0.1 ([#560](https://github.com/cric96/inline-mermaid/issues/560)) ([23567eb](https://github.com/cric96/inline-mermaid/commit/23567ebf66890b705f54f06d445cd77ac606e4fc))
+* **deps:** update dependency jsdom to v31.1.0 ([#574](https://github.com/cric96/inline-mermaid/issues/574)) ([507509a](https://github.com/cric96/inline-mermaid/commit/507509ae6c9a735c639a26b1ff5e62b4a471a850))
+* **deps:** update dependency jsdom to v31.2.0 ([#576](https://github.com/cric96/inline-mermaid/issues/576)) ([5adb7d9](https://github.com/cric96/inline-mermaid/commit/5adb7d9bd5066173ef751b7fa1c1607637212f06))
+* **deps:** update dependency jsdom to v31.3.0 ([#579](https://github.com/cric96/inline-mermaid/issues/579)) ([2e39ee6](https://github.com/cric96/inline-mermaid/commit/2e39ee60cac2a6870bfbc492b7d149788719b9a0))
+* **deps:** update dependency jsonpath-plus to v11.3.0 ([#557](https://github.com/cric96/inline-mermaid/issues/557)) ([ecb35ee](https://github.com/cric96/inline-mermaid/commit/ecb35ee9d24e444761f251acd1183e3cff2cfb37))
+* **deps:** update dependency puppeteer to v25.17.0 ([#559](https://github.com/cric96/inline-mermaid/issues/559)) ([e510f4b](https://github.com/cric96/inline-mermaid/commit/e510f4bb59d0d89d022ac8f73ed67fe2d478e03b))
+* **deps:** update dependency puppeteer to v25.18.1 ([#563](https://github.com/cric96/inline-mermaid/issues/563)) ([1642fb5](https://github.com/cric96/inline-mermaid/commit/1642fb5fef0c301b72003c5fb7432ea99c31a7c2))
+* **deps:** update dependency puppeteer to v25.19.0 ([#565](https://github.com/cric96/inline-mermaid/issues/565)) ([5583648](https://github.com/cric96/inline-mermaid/commit/558364881f6c41861a1a63155b0e67286f86f860))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#562](https://github.com/cric96/inline-mermaid/issues/562)) ([e1e1311](https://github.com/cric96/inline-mermaid/commit/e1e13114255100ca62dcd28db677f44b06f8f7f3))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#564](https://github.com/cric96/inline-mermaid/issues/564)) ([513e649](https://github.com/cric96/inline-mermaid/commit/513e649558a759eac1202f27a34c2e21298f8343))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#571](https://github.com/cric96/inline-mermaid/issues/571)) ([c59f968](https://github.com/cric96/inline-mermaid/commit/c59f968c2f285f39c333514d5bd5170ff5cc60de))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#573](https://github.com/cric96/inline-mermaid/issues/573)) ([9df02b1](https://github.com/cric96/inline-mermaid/commit/9df02b149cb299d59332caf797958afc41def287))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#575](https://github.com/cric96/inline-mermaid/issues/575)) ([395faea](https://github.com/cric96/inline-mermaid/commit/395faea8c4b6813327a5bc28a6fbd40e770aeee7))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#580](https://github.com/cric96/inline-mermaid/issues/580)) ([703270c](https://github.com/cric96/inline-mermaid/commit/703270c8dc00472a515b73136759a9aed84a3a63))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#581](https://github.com/cric96/inline-mermaid/issues/581)) ([46aac5b](https://github.com/cric96/inline-mermaid/commit/46aac5b8b7de2b630e9fb8a3d6d8fe50aa4d87ac))
+* **deps:** update node.js to 26.14 ([#568](https://github.com/cric96/inline-mermaid/issues/568)) ([dddbc30](https://github.com/cric96/inline-mermaid/commit/dddbc30c423b51871230046a0a3dd572f29c4848))
+* **deps:** update node.js to 26.15 ([#572](https://github.com/cric96/inline-mermaid/issues/572)) ([a7679a2](https://github.com/cric96/inline-mermaid/commit/a7679a2a2fd2d187fca29a281478d63dfc6fdc2c))
+
+### Bug Fixes
+
+* only select top-level CSS files by default and stop if ambiguous ([50bab0d](https://github.com/cric96/inline-mermaid/commit/50bab0d97f2aa66d783a79becbb6a72c92d1e38c))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#567](https://github.com/cric96/inline-mermaid/issues/567)) ([5d4591b](https://github.com/cric96/inline-mermaid/commit/5d4591b613eecf7ab53a71ffb51ae7037a9ccb48))
+
+### Refactoring
+
+* import @actions/core as a namespace ([#582](https://github.com/cric96/inline-mermaid/issues/582)) ([7274823](https://github.com/cric96/inline-mermaid/commit/72748234524d3b9c86e2911d076cbd1423588e93))
+
 ## [1.25.0](https://github.com/cric96/inline-mermaid/compare/1.24.2...1.25.0) (2026-11-06)
 
 ### Dependency updates
