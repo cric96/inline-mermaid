@@ -25,8 +25,8 @@ inputs:
     default: "$.params.reveal_hugo.mermaid[0]"
 
   css-file-regex:
-    description: The regex used to search the css file. Only on CSS file can be used.
-    default: css\\/.*\\\.css$
+    description: The regex used to search the css file. The regex is applied to the path relative to root-folder. If more than one file matches, the action fails; if none does, no custom CSS is used.
+    default: ^css\\/.*\\\.css$
 
 runs:
   using: "composite"

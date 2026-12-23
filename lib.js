@@ -2,6 +2,7 @@ import {promises} from 'fs';
 import temp from 'temp';
 import path from 'path';
 import toml from 'toml';
+import find from 'recursive-path-finder-regexp';
 import {JSONPath} from 'jsonpath-plus';
 import {run} from '@mermaid-js/mermaid-cli';
 import {parse, generate, walk} from 'css-tree';
@@ -14,6 +15,34 @@ const svgIdPrefix = 'inline-mermaid-';
 
 // Selectors of the document root, rewritten as the SVG when scoping a style
 const rootSelectors = new Set(['root', 'host', 'html', 'body']);
+
+/**
+ * Select the CSS file used to style the diagrams.
+ * The regex is tested against the paths relative to `rootFolder`.
+ * @param {String} rootFolder - The directory in which the search will occur.
+ * @param {String} cssRegex - The regex matching the CSS file.
+ * @return {String} - The path of the CSS file, undefined if nothing matches.
+ * @throws {Error} - If more than one file matches.
+ */
+export function selectCssFile(rootFolder, cssRegex) {
+  const regex = new RegExp(cssRegex);
+  // the finder returns undefined if the folder cannot be read
+  const files = find(/^/, {basePath: rootFolder, isFile: true}) ?? [];
+  const matches = files
+  // on Windows, let regexes using / as separator match as well
+      .filter((file) =>
+        regex.test(file) || regex.test(file.replaceAll(path.sep, '/')))
+      .map((file) => path.join(rootFolder, file));
+  if (matches.length > 1) {
+    throw Error(
+        `The css-file-regex ${cssRegex} matches more than one file:\n` +
+          matches.map((file) => `  ${file}\n`).join('') +
+          'Set css-file-regex to a regex matching only the intended file ' +
+          `(it is tested against the path relative to ${rootFolder}).`,
+    );
+  }
+  return matches[0];
+}
 
 /**
  * Load the mermaid configuration from a reveal-hugo toml configuration.

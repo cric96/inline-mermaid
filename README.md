@@ -28,7 +28,7 @@ jobs:
       uses: cric96/inline-mermaid@v1.8.0
     # ... Do whatever you want with new HTML pages with the SVG inlined :)
 ```
-With this configuration, the action will inline each mermaid code found in `build/*` in each `index.html` file found in `build/` (or in its subdirectories) using the configuration `config.toml` file selecting the mermaid configuration through `params.reveal_hugo.mermaid[0]` and using, as a CSS file, the first match of this regex: `css\\/.*\\\.css$`. 
+With this configuration, the action will inline each mermaid code found in `build/*` in each `index.html` file found in `build/` (or in its subdirectories) using the configuration `config.toml` file selecting the mermaid configuration through `params.reveal_hugo.mermaid[0]` and using, as a CSS file, the only file whose path, relative to `build/`, matches this regex: `^css\\/.*\\\.css$`. 
 
 Repository examples:
 - [Inline HTML pages and deploy them in GHA pages](https://github.com/cric96/example-inline-mermaid)
@@ -40,6 +40,6 @@ Repository examples:
 |`file-regex` | the regex used to match the file in which the bot will find mermaid graph and will inline it | `index\\.html?$` |
 |`root-folder` | the folder in which the bot will start the search for files that match the `file-regex` selected | `build` |
 |`config-file` | the file path in which the the mermaid configuration is stored. Currently it accepts only `toml` file. | `config.toml` |
-|`css-file-regex` | the regex used to find the css file style associated with the mermaid graph | `css\\/.*\\\.css$` |
+|`css-file-regex` | the regex used to find the css file style associated with the mermaid graph. It is applied to the path relative to `root-folder`: by default, only files inside the top-level `css/` folder are considered. If more than one file matches, the action fails without changing any page; if none does, no custom CSS is used | `^css\\/.*\\\.css$` |
 |`config-path-regex` | the [json-path](https://jsonpath-plus.github.io/JSONPath/docs/ts/) regex in which the mermaid configuration is stored | `$.params.reveal_hugo.mermaid[0]` |
 
